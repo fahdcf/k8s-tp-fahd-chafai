@@ -2,6 +2,6 @@ api:
   replicas: 1
   image:
     repository: ghcr.io/fahdcf/ensah-api
-    tag: "1.0"
+    tag: "9c8f2a15d158f32a9186bc39ed2cba05d9051293"
 postgres:
   storage: 1Gi
