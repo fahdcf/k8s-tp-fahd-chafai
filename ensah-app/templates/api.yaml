@@ -4,7 +4,6 @@ metadata:
   name: {{ .Release.Name }}-api
 spec:
   replicas: {{ .Values.api.replicas }}
-  progressDeadlineSeconds: 45
   selector:
     matchLabels:
       app: api
@@ -45,7 +44,7 @@ spec:
           resources:
             {{- toYaml .Values.api.resources | nindent 12 }}
           readinessProbe:
-            httpGet: {path: /api/health, port: 8999}
+            httpGet: {path: /api/health, port: 8000}
             periodSeconds: 5
           livenessProbe:
             httpGet: {path: /api/health, port: 8000}
